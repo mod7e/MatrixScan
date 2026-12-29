@@ -93,7 +93,7 @@ void scanTask(void *) {
 }
 
 uint16_t shade(bool ble, int level) {   // level 0..255
-  return tft.color565(0, level, ble ? level * 3 / 4 : 0);
+  return tft.color565(0, level, 0);
 }
 
 void respawn(Lane &l) {

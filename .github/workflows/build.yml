@@ -1,0 +1,19 @@
+name: Build firmware
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      ARDUINO_BOARD_MANAGER_ADDITIONAL_URLS: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - run: |
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32@3.3.12
+          arduino-cli lib install "Adafruit ST7735 and ST7789 Library"
+          arduino-cli compile --fqbn esp32:esp32:esp32c5:PartitionScheme=huge_app --output-dir out MatrixScan
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MatrixScan-firmware
+          path: out/*.merged.bin

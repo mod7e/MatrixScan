@@ -128,7 +128,7 @@ void drawLane(int row) {
     for (int i = 0; i < len; i++) {
       int cx = x + i * CW;
       if (cx <= -CW || cx >= W) continue;
-      uint16_t c = (i == 0) ? ST77XX_WHITE : shade(l.item.ble, 255);
+      uint16_t c = (i == 0) ? ST77XX_GREEN : shade(l.item.ble, 255);
       canvas.drawChar(cx, 0, l.item.text[i], c, c, 2);
     }
     for (int i = 0; i < TRAIL; i++) {    // fading random glyphs behind
@@ -151,7 +151,7 @@ void drawStatus() {
   else snprintf(s, sizeof(s), "WiFi:%d  BLE:%d  next scan %ds", wifiCount, bleCount, left);
   canvas.fillScreen(0);
   canvas.setTextSize(1);
-  canvas.setTextColor(ST77XX_WHITE);
+  canvas.setTextColor(ST77XX_RED);
   canvas.setCursor(4, 4);
   canvas.print(s);
   tft.drawRGBBitmap(0, LANES * ROW, canvas.getBuffer(), W, ROW);

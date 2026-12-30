@@ -2,6 +2,12 @@
 
 Passive display of nearby WiFi networks (2.4 + 5 GHz) and BLE devices.
 
+## Features
+* Matrix style Digital Rain scrolling display of nearby WiFi networks and BLE devices names
+* Rescans every 60 seconds
+* Displays number of WiFi/BLE found
+* Scanner countdown
+
 ## Installation
 Install the bin file in Releases as you would any other NM-CYD-C5 firmware.
 

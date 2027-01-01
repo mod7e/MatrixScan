@@ -9,7 +9,7 @@ Passive display of nearby WiFi networks (2.4 + 5 GHz) and BLE devices.
 * Scanner countdown
 
 ## Installation
-Install the **MatrixScan.bin** file in Releases as you would any other NM-CYD-C5 firmware.
+Install the **MatrixScan.bin** file as you would any other NM-CYD-C5 firmware.
 
 ## About
 Made with *Claude.ai* and *Github/Copilot* (no coding by me).

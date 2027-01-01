@@ -9,10 +9,10 @@ Passive display of nearby WiFi networks (2.4 + 5 GHz) and BLE devices.
 * Scanner countdown
 
 ## Installation
-Install the bin file in Releases as you would any other NM-CYD-C5 firmware.
+Install the **MatrixScan.bin** file in Releases as you would any other NM-CYD-C5 firmware.
 
 ## About
-Made with Claude.ai and Github/Copilot (no coding by me) .
+Made with *Claude.ai* and *Github/Copilot* (no coding by me).
 
 ## Claude Prompt
 Create a NM-CYD-C5 firmware bin file that detects all Bluetooth devices and WiFi networks in the area and scrolls the names horizontally across the screen in the style of the Matrix digital rain with a detect refresh rate of every sixty seconds.

@@ -2,6 +2,8 @@
 
 Passive display of nearby WiFi networks (2.4 + 5 GHz) and BLE devices.
 
+<img width="1300" height="714" alt="IMG_2212-0001" src="https://github.com/user-attachments/assets/090db870-8a12-4ce1-bcbc-2c77f8529d68" />
+
 ## Features
 * Matrix style Digital Rain scrolling display of nearby WiFi networks and BLE devices names
 * Rescans every 60 seconds
